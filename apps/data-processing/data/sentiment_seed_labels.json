@@ -1,0 +1,236 @@
+[
+  {
+    "text": "Bitcoin surges to all-time high as institutional demand skyrockets",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Stellar XLM pumps 30% following major partnership announcement",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "DeFi protocol records record TVL amid bull market rally",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Crypto market recovers strongly after brief dip; altcoins lead the charge",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Soroban smart contract ecosystem sees explosive developer growth",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "XLM breaks resistance at $0.50 in high-volume session",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Major exchange lists XLM/USDC pair, boosting liquidity",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Crypto hedge funds report double-digit gains as BTC moons",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Stellar Development Foundation announces community grant programme",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Blockchain adoption accelerates across emerging markets",
+    "label": "positive",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Bitcoin crashes below $20,000 as panic selling grips the market",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Crypto exchange hacked; $200 million in user funds stolen",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "SEC sues major DeFi protocol over unregistered securities offering",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "XLM plunges 18% after whale wallet dumps large position",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Stablecoin de-pegs amid liquidity crisis; contagion fears spread",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Crypto market collapses as macro headwinds intensify",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Regulatory crackdown on crypto businesses triggers bear market",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "DeFi project rug-pulls investors; $50 million lost overnight",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Bitcoin mining profitability hits two-year low amid energy crisis",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Network outage on popular L1 chain causes widespread transaction failures",
+    "label": "negative",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Bitcoin trades sideways as market awaits Fed rate decision",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Stellar Foundation releases quarterly report on network activity",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Crypto trading volumes remain stable heading into the weekend",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Ethereum gas fees fluctuate within normal range",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "New wallet version released with minor bug fixes",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "XLM/USD pair shows low volatility over past 24 hours",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Developer conference agenda published; topics include smart contracts",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Crypto market cap holds at $1 trillion range amid low liquidity",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "On-chain data shows moderate increase in active addresses this week",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Staking rewards remain unchanged after protocol upgrade vote",
+    "label": "neutral",
+    "split": "train",
+    "labeller": "seed"
+  },
+  {
+    "text": "Stellar XLM rallies 25% on heavy volume, breaking key resistance",
+    "label": "positive",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "BTC nears six-month high as on-chain accumulation signals bullish trend",
+    "label": "positive",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "Leading payment firm integrates Stellar network for cross-border transfers",
+    "label": "positive",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "Market-wide dump wipes $300 billion from total crypto capitalisation",
+    "label": "negative",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "Regulators freeze assets of major crypto lender amid insolvency probe",
+    "label": "negative",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "XLM fails to reclaim support; downtrend continues for third week",
+    "label": "negative",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "Weekly crypto market wrap: mixed signals as summer trading lull continues",
+    "label": "neutral",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "Soroban testnet upgrade deployed; no mainnet impact expected",
+    "label": "neutral",
+    "split": "eval",
+    "labeller": "seed"
+  },
+  {
+    "text": "Blockchain analytics firm publishes quarterly report on DeFi usage",
+    "label": "neutral",
+    "split": "eval",
+    "labeller": "seed"
+  }
+]
